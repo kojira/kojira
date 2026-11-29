@@ -1,8 +1,8 @@
 {
   "totalStars": 89,
-  "commits": 21213,
-  "prs": 3997,
-  "issues": 2918,
+  "commits": 21306,
+  "prs": 4036,
+  "issues": 2931,
   "reviews": 50,
   "followers": 74,
   "contributedTo": 72,
@@ -21,7 +21,7 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 98180005,
+      "bytes": 98189500,
       "percentage": 35.4
     },
     {
@@ -39,13 +39,13 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 6024512,
+      "bytes": 6094414,
       "percentage": 2.2
     },
     {
       "name": "Others",
       "color": "#6e7681",
-      "bytes": 21806194,
+      "bytes": 21873179,
       "percentage": 7.8
     }
   ]

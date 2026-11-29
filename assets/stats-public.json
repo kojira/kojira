@@ -1,14 +1,14 @@
 {
   "totalStars": 84,
-  "commits": 6841,
-  "prs": 3997,
-  "issues": 2918,
+  "commits": 6887,
+  "prs": 4036,
+  "issues": 2931,
   "reviews": 50,
   "followers": 74,
   "contributedTo": 72,
   "rank": {
     "level": "A++",
-    "score": 0.8974600530627806
+    "score": 0.8974600531783139
   },
   "year": 2026,
   "languages": [
@@ -21,7 +21,7 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 97529643,
+      "bytes": 97539138,
       "percentage": 38.1
     },
     {
@@ -39,13 +39,13 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 5846886,
+      "bytes": 5916788,
       "percentage": 2.3
     },
     {
       "name": "Others",
       "color": "#6e7681",
-      "bytes": 19320982,
+      "bytes": 19387967,
       "percentage": 7.6
     }
   ]
