@@ -1,14 +1,14 @@
 {
   "totalStars": 84,
-  "commits": 7254,
-  "prs": 4120,
-  "issues": 2967,
+  "commits": 7238,
+  "prs": 4124,
+  "issues": 2970,
   "reviews": 50,
   "followers": 74,
   "contributedTo": 73,
   "rank": {
     "level": "A++",
-    "score": 0.8974600537206229
+    "score": 0.8974600537066966
   },
   "year": 2026,
   "languages": [
@@ -16,7 +16,7 @@
       "name": "Python",
       "color": "#3572A5",
       "bytes": 101968019,
-      "percentage": 39.7
+      "percentage": 39.6
     },
     {
       "name": "TypeScript",
@@ -27,8 +27,8 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "bytes": 17297806,
-      "percentage": 6.7
+      "bytes": 17389441,
+      "percentage": 6.8
     },
     {
       "name": "C++",
