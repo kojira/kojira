@@ -1,8 +1,8 @@
 {
   "totalStars": 90,
-  "commits": 23107,
-  "prs": 4425,
-  "issues": 3062,
+  "commits": 23230,
+  "prs": 4452,
+  "issues": 3067,
   "reviews": 50,
   "followers": 75,
   "contributedTo": 73,
@@ -21,7 +21,7 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 100000815,
+      "bytes": 100039834,
       "percentage": 35.2
     },
     {
@@ -33,8 +33,8 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "bytes": 22028321,
-      "percentage": 7.7
+      "bytes": 22099316,
+      "percentage": 7.8
     },
     {
       "name": "JavaScript",
@@ -45,8 +45,8 @@
     {
       "name": "Others",
       "color": "#6e7681",
-      "bytes": 23889115,
-      "percentage": 8.5
+      "bytes": 24052031,
+      "percentage": 8.4
     }
   ]
 }
