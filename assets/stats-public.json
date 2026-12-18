@@ -1,14 +1,14 @@
 {
   "totalStars": 86,
-  "commits": 7966,
-  "prs": 4498,
-  "issues": 3074,
+  "commits": 7990,
+  "prs": 4505,
+  "issues": 3075,
   "reviews": 50,
   "followers": 75,
-  "contributedTo": 73,
+  "contributedTo": 74,
   "rank": {
     "level": "S",
-    "score": 0.9002377063664402
+    "score": 0.9002377063691852
   },
   "year": 2026,
   "languages": [
@@ -21,14 +21,14 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 99389472,
-      "percentage": 37.6
+      "bytes": 99489329,
+      "percentage": 37.5
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "bytes": 20986230,
-      "percentage": 7.9
+      "bytes": 21161568,
+      "percentage": 8
     },
     {
       "name": "C++",
@@ -45,7 +45,7 @@
     {
       "name": "Others",
       "color": "#6e7681",
-      "bytes": 21869044,
+      "bytes": 21931567,
       "percentage": 8.3
     }
   ]
