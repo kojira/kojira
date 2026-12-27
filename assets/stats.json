@@ -1,11 +1,11 @@
 {
   "totalStars": 92,
-  "commits": 24375,
-  "prs": 4663,
-  "issues": 3113,
+  "commits": 24422,
+  "prs": 4676,
+  "issues": 3115,
   "reviews": 50,
   "followers": 76,
-  "contributedTo": 76,
+  "contributedTo": 77,
   "rank": {
     "level": "S",
     "score": 0.9078911218301474
@@ -15,7 +15,7 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 105363515,
+      "bytes": 105363546,
       "percentage": 36.7
     },
     {
@@ -33,20 +33,20 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "bytes": 23400079,
-      "percentage": 8.1
+      "bytes": 23493673,
+      "percentage": 8.2
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 6433684,
+      "bytes": 6433685,
       "percentage": 2.2
     },
     {
       "name": "Others",
       "color": "#6e7681",
-      "bytes": 24894126,
-      "percentage": 8.8
+      "bytes": 24901486,
+      "percentage": 8.7
     }
   ]
 }
