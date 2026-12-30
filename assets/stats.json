@@ -1,7 +1,7 @@
 {
   "totalStars": 92,
-  "commits": 24498,
-  "prs": 4689,
+  "commits": 24508,
+  "prs": 4697,
   "issues": 3121,
   "reviews": 50,
   "followers": 76,
@@ -33,7 +33,7 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "bytes": 23582859,
+      "bytes": 23605382,
       "percentage": 8.2
     },
     {
@@ -45,7 +45,7 @@
     {
       "name": "Others",
       "color": "#6e7681",
-      "bytes": 25016227,
+      "bytes": 25016281,
       "percentage": 8.8
     }
   ]
